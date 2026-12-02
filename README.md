@@ -41,6 +41,18 @@ Eingabe aus einer Datei:
 ./main < input.txt
 ```
 
+Alternativ kann das Programm eine Datei direkt mit `ifstream` lesen. In `main.cpp` steht dafür ein auskommentiertes Beispiel mit `getline`; zum Verwenden muss es angepasst und aktiviert werden. Ersetze `"filename.txt"` durch den Dateinamen und lies die Zeilen im Schleifenrumpf weiter:
+
+```cpp
+ifstream MyReadFile("input.txt");
+string myText;
+while (getline(MyReadFile, myText)) {
+    // Zeile verarbeiten
+}
+```
+
+Der Dateiname ist relativ zum Arbeitsverzeichnis, aus dem das Programm gestartet wird. Für `ifstream` wird `<fstream>` benötigt (bei der Vorlage ist der Header bereits über `bits/stdc++.h` enthalten).
+
 ## Typen, Konstanten und Makros
 
 ### Typ-Aliase und Konstanten

@@ -24,6 +24,7 @@ const ll MOD = 1e9+7;
 #define coun(a) count(a.begin(),a.end())
 #define coun0(a) count(a.begin(), a.end(), 0)
 
+
 //Sortier-Objekte
 enum class Cmp { Up, Down };
 
@@ -1148,7 +1149,7 @@ struct LCA {
 
 
 // ---------- Sieve ----------
-vector<char> sieve_primes(int maxN){
+vector<char> sieve_primes(int maxN) {
     vector<char> is_prime(maxN+1,true);
     if(maxN>=0) is_prime[0]=false;
     if(maxN>=1) is_prime[1]=false;
@@ -1663,5 +1664,15 @@ int main() {
     while(schleife--) {
         
     }
+    /*
+    Create a text string, which is used to output the text file
+    string myText;
+    // Read from the text file
+    ifstream MyReadFile("filename.txt");
+    // Use a while loop together with the getline() function to read the file line by line
+    while (getline (MyReadFile, myText)) {
+        
+    }
+    */
     return 0;
 }
